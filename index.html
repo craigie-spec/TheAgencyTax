@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Agency Tax — Plain-Text Breakdown</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      color: #1a1a1a;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+      background: #fafafa;
+    }
+    h1 { font-size: 1.75rem; line-height: 1.25; margin-bottom: 1rem; }
+    h2 { font-size: 1.25rem; margin-top: 2rem; margin-bottom: 0.75rem; }
+    img {
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+      border: 1px solid #e5e5e5;
+      margin: 1rem 0 1.5rem;
+      display: block;
+    }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.65rem; }
+    .cta-box {
+      margin-top: 2.25rem;
+      padding: 1.25rem 1.5rem;
+      background: #ffffff;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+    }
+    .btn {
+      display: inline-block;
+      background: #1a1a1a;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 0.65rem 1.1rem;
+      border-radius: 4px;
+      font-weight: 500;
+      font-size: 0.95rem;
+      margin-right: 0.5rem;
+      margin-top: 0.5rem;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-secondary {
+      background: #ffffff;
+      color: #1a1a1a;
+      border: 1px solid #ccc;
+    }
+    .note {
+      font-size: 0.875rem;
+      color: #555;
+      margin-top: 0.75rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>The Agency Tax (Plain-Text Breakdown)</h1>
+
+  <!-- Replace the src with your actual image filename -->
+  <img src="agency-tax.png" alt="Agency tax workflow graphic">
+
+  <p>Most agencies between 10 and 50 people don't have a software shortage—they have an invisible handoff tax. Every time a lead, client note, or status update has to be copied between a form, a spreadsheet, a Slack thread, and a CRM, someone senior ends up being the glue.</p>
+
+  <h2>What the headless setup actually does</h2>
+  <p>Instead of bolting on another bloated platform or paying per-seat for a dashboard nobody checks, the logic runs quietly behind the tools you already use:</p>
+  <ul>
+    <li><strong>Deterministic, rule-based routing:</strong> No black-box AI guessing. Fixed triggers move the right data to the right place and log every step so you can audit it.</li>
+    <li><strong>Zero extra dashboards to babysit:</strong> Your team keeps working where they already are—email, existing spreadsheets, or your current inbox.</li>
+    <li><strong>Portable data:</strong> Built on open formats and standard webhooks, so you're never locked into a proprietary vendor or per-user pricing trap.</li>
+  </ul>
+
+  <div class="cta-box">
+    <h2 style="margin-top: 0;">Curious how this maps to your setup?</h2>
+    <p style="margin-bottom: 0.5rem;">No signup wall, no mailing list, no "book a 30-minute discovery call." Send a quick one-liner on which two tools eat up the most copy-paste time right now—I'll reply asynchronously with a plain-text sketch.</p>
+
+    <a class="btn" href="mailto:kraig@kraighiggs.com?subject=Agency%20tax%20note">Email me directly</a>
+    <button class="btn btn-secondary" type="button" onclick="copyEmail(this)">Copy kraig@kraighiggs.com</button>
+    <p class="note">Opens your default mail app, or just copy the address into whatever inbox you use.</p>
+  </div>
+
+  <script>
+    function copyEmail(btn) {
+      navigator.clipboard.writeText('kraig@kraighiggs.com').then(() => {
+        const original = btn.textContent;
+        btn.textContent = 'Copied!';
+        setTimeout(() => { btn.textContent = original; }, 2000);
+      });
+    }
+  </script>
+</body>
+</html>
